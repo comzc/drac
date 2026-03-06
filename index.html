@@ -1,6 +1,268 @@
 <!DOCTYPE html>
-<html>
+<html lang="ko">
+
 <head>
-<meta http-equiv="refresh" content="0; url=report-b.html">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>통합적 관점에서 본 가정법원 아동 사건 실무의 개선과제 | DRAC</title>
+    <meta name="description" content="아동학대, 이혼·가정폭력, 소년범 사건에서 가정법원의 아동 보호 역할과 실무 개선과제를 다룬 DRAC 장애인권익옹호기관 보고서입니다.">
+    <meta property="og:title" content="통합적 관점에서 본 가정법원 아동 사건 실무의 개선과제">
+    <meta property="og:description" content="아동학대, 이혼·가정폭력, 소년범 사건에서 가정법원의 아동 보호 역할과 실무 개선과제를 다룬 보고서">
+    <meta property="og:type" content="article">
+    <meta name="twitter:card" content="summary">
+    <meta property="og:image" content="logo_1x.png">
+    <link rel="icon" href="logo_1x.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://www.youtube.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
+
+<body>
+    <a href="#slide1" class="skip-link">본문 바로가기</a>
+    <div class="global-progress" id="globalProgress" role="progressbar" aria-label="전체 읽기 진행률"></div>
+
+    <nav class="slide-nav" id="slideNav" aria-label="주제 탐색">
+        <button class="slide-arrow" onclick="goPrev()" aria-label="이전 주제">◀</button>
+        <button class="slide-label" data-i="home" onclick="goSlide(0)">처음으로</button>
+        <button class="dot" data-i="0" onclick="goSlide(1)" aria-label="아동학대 섹션"></button>
+        <button class="slide-label" data-i="0" onclick="goSlide(1)">아동학대</button>
+        <button class="dot" data-i="1" onclick="goSlide(2)" aria-label="이혼·가폭 섹션"></button>
+        <button class="slide-label" data-i="1" onclick="goSlide(2)">이혼·가폭</button>
+        <button class="dot" data-i="2" onclick="goSlide(3)" aria-label="소년범 섹션"></button>
+        <button class="slide-label" data-i="2" onclick="goSlide(3)">소년범</button>
+        <button class="slide-arrow" onclick="goNext()" aria-label="다음 주제">▶</button>
+    </nav>
+
+    <main class="slide-container" id="slideContainer" role="main">
+        <div class="slide-track" id="slideTrack">
+
+            <!-- Slide 0: Hero -->
+            <div class="slide hero-slide" id="slide0">
+                <img src="logo_1x.png" alt="DRAC" class="hero-logo">
+                <h1>통합적 관점에서 본<br>가정법원 아동 사건 실무의 개선과제</h1>
+                <p class="subtitle">아이의 삶을 지키는 법원의 역할, 함께 고민해 주실래요?</p>
+                <div class="topic-cards">
+                    <button class="topic-card tc1" onclick="goSlide(1)" aria-label="아동학대 섹션으로 이동">
+                        <div class="topic-icon" aria-hidden="true">🛡️</div>
+                        <h3>아동학대</h3>
+                        <p>학대피해 아동을 보호하는<br>마지막 문턱, 법원</p>
+                    </button>
+                    <button class="topic-card tc2" onclick="goSlide(2)" aria-label="이혼·가정폭력 섹션으로 이동">
+                        <div class="topic-icon" aria-hidden="true">👨‍👩‍👧</div>
+                        <h3>이혼·가정폭력</h3>
+                        <p>부부의 갈등이<br>아이의 삶이 되는 순간</p>
+                    </button>
+                    <button class="topic-card tc3" onclick="goSlide(3)" aria-label="소년범 섹션으로 이동">
+                        <div class="topic-icon" aria-hidden="true">🌱</div>
+                        <h3>소년범</h3>
+                        <p>아이를 벌주는 재판,<br>아이를 바꾸는 재판</p>
+                    </button>
+                </div>
+                <button class="scroll-hint" onclick="goSlide(1)" aria-label="첫 번째 주제로 이동">▶ 주제를 선택하거나 오른쪽으로 넘겨
+                    시작하세요</button>
+            </div>
+
+            <!-- Slide 1: 아동학대 -->
+            <section class="slide s-abuse" id="slide1" aria-label="아동학대">
+                <div class="reading-bar">
+                    <div class="reading-fill" id="rf1"></div>
+                </div>
+                <div class="section-pad">
+                    <div class="section-header fade-up">
+                        <div class="section-icon">🛡️</div>
+                        <h2>학대피해 아동을 보호하는 마지막 문턱, 법원</h2>
+                        <p class="section-sub">– 아동학대 사건에서 보호 공백을 막기 위한 법원의 개입 –</p>
+                    </div>
+                    <div class="keywords fade-up">
+                        <div class="keyword-card">학대신고는 됐는데 아이는 정말 안전해졌을까요</div>
+                        <div class="keyword-card">법원은 어떤 기준으로 아이 분리를 결정할까요</div>
+                        <div class="keyword-card">신청이 없이도 판사가 아동을 보호할 수 있다고요?</div>
+                        <div class="keyword-card">보호시설에 가는 것이 아이에게 최선일까요</div>
+                    </div>
+                    <div class="body-text fade-up">
+                        <p>아동학대는 대부분 집 안에서 벌어져요. 아이가 스스로 도움을 청하기는 어렵고, 주변 어른이 알아차려 신고해야 밖으로 드러나요. 신고가 되었다고 해서 아이가 바로
+                            안전해지는 것도 아니에요. 현장 확인과 조사, 보호 조치가 이어지기까지 시간이 걸려요. 신고가 접수되면 공무원과 경찰이 나눠서 일을 하기 때문에, 과정도 복잡해져요.
+                        </p>
+                        <p>아동학대 사건은 신고를 받는 곳, 조사를 하는 곳, 아이를 맡아 돌보는 곳, 그리고 법원이 나뉘어 움직여요. 문제는 이 흐름이 하나로 이어지지 않는다는 점이에요.
+                            한쪽에서는 위험하다고 보는데, 다른 쪽에서는 아직 더 지켜보자고 하기도 해요. 정보가 흩어지고 책임이 나뉘면서, 아이의 상황이 전체로 보이지 않는 순간이 생겨요. 그
+                            틈에서 아이는 보호를 제대로 받지 못하기도 해요.</p>
+                        <p>그런데 그거 아세요? 가정법원이 아이를 보호할 수 있는 제도는 이미 있다는 것을요. 피해아동 보호명령이라고 하는 제도인데요, 아이를 가해자와 떼어놓거나, 잠시 다른
+                            곳에서 지내게 하거나, 치료와 도움을 받게 할 수 있어요. 하지만 이런 보호 결정은 대부분 다른 기관의 요청이 있어야 시작돼요.</p>
+                    </div>
+                    <div class="pull-quote">법원이 스스로 시작할 수 있는 보호 절차를, 이름만 두는 것이 아니라 실제로 잘 사용해야 하지 않을까요?</div>
+                    <div class="body-text fade-up">
+                        <p>법원이 보호 결정을 내린 뒤에도 문제가 남아요. 아이가 실제로 안전한지, 약속한 돌봄과 치료가 잘 이어지고 있는지 계속 살펴봐야겠죠. 하지만 이런 점검은 느슨해지기
+                            쉬워요. 현장에서의 상황이 재판부까지 잘 전해지지 않는 경우도 있어요. 보호가 한 번의 결정으로 끝나고, 그 뒤의 삶까지 이어서 챙기지 못하는 구조예요.</p>
+                        <p>법원이 스스로 나서서 바로 보호 절차를 시작할 수 있는 길도 열려 있어요. 다른 재판을 하다가 아이가 학대받고 있다는 사실을 알게 되면, 따로 요청이 없어도 보호
+                            절차를 열 수 있어요. 그런데 실제로는 이런 방식이 거의 쓰이지 않아요. 제도는 있지만, 현장에서는 잘 쓰이지 않는 거예요.</p>
+                        <p>이제는 법원이 스스로 시작할 수 있는 보호 절차를, 이름만 두는 것이 아니라 실제로 잘 사용해야 하지 않을까요? 다른 재판에서 학대 흔적을 알게 되었을 때, 추가
+                            요청을 기다리지 말고 곧바로 보호 결정을 할 수 있도록 기준과 절차가 분명해진다면 아이에게 참 좋을텐데 말이죠.</p>
+                        <p>여러 기관이 따로 움직이더라도, 한 아이의 보호 과정만큼은 한 줄로 이어져야 하지 않을까요? 조사 결과와 보호 조치, 법원의 결정이 끊기지 않고 이어져야 아이의 삶에
+                            필요한 도움이 될 테니까요.</p>
+                        <p>그리고 무엇보다 아이의 상태가 종이 몇 장으로만 정리되지 않도록, 현장에서 본 모습과 아이의 말이 판단에 더 잘 담기도록 바꿔야 하지 않을까요? 보호는 한 번의
+                            결정으로 끝나는 게 아니라, 아이가 안전해질 때까지 이어지는 과정이 참 중요해요.</p>
+                        <p>아동학대 사건에서 법원은 단순히 결정을 내리는 곳이 아니에요. 아이의 삶이 실제로 달라지는지 끝까지 살피는 마지막 문턱이에요. 이 문턱이 이름만 있는 문턱이 아니라,
+                            정말로 아이를 지켜주는 문턱이 되는 길. 같이 아래 보고서를 열어 확인해 보실래요?</p>
+                    </div>
+                    <div class="media-stack fade-up">
+                        <div class="media-box">
+                            <h4><span class="media-label">VIDEO</span> 영상으로 보기</h4>
+                            <div class="video-wrapper"><iframe
+                                    data-src="https://www.youtube.com/embed/nDAy8edSHuQ?rel=0&modestbranding=1"
+                                    title="아동학대 영상" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                                    loading="lazy"></iframe></div>
+                        </div>
+                        <div class="media-box">
+                            <h4><span class="media-label">PDF</span> 보고서 원문 보기</h4>
+                            <div class="pdf-preview"><iframe data-src="drac-report.pdf#page=19&navpanes=0&toolbar=0"
+                                    title="보고서 PDF" loading="lazy"></iframe></div>
+                            <a href="drac-report.pdf#page=19" target="_blank" class="cta-btn">📖 PDF 전체 열기 (19쪽부터)</a>
+                        </div>
+                    </div>
+                    <div class="nav-prompt"><button class="nav-btn" onclick="goSlide(0)">← 처음으로</button><button
+                            class="nav-btn next" onclick="goSlide(2)">다음: 이혼·가정폭력 →</button></div>
+                </div>
+            </section>
+
+            <!-- Slide 2: 이혼·가정폭력 -->
+            <section class="slide s-divorce" id="slide2" aria-label="이혼·가정폭력">
+                <div class="reading-bar">
+                    <div class="reading-fill" id="rf2"></div>
+                </div>
+                <div class="section-pad">
+                    <div class="section-header fade-up">
+                        <div class="section-icon">👨‍👩‍👧</div>
+                        <h2>부부의 갈등이 아이의 삶이 되는 순간</h2>
+                        <p class="section-sub">-이혼·가정폭력 사건에서 아동을 보호하는 법원의 역할-</p>
+                    </div>
+                    <div class="keywords fade-up">
+                        <div class="keyword-card">부모가 이혼할 때 법원은 아이의 말을 얼마나 듣고 있을까요</div>
+                        <div class="keyword-card">면접교섭이 아이에게 위험해지는 순간이 있어요</div>
+                        <div class="keyword-card">아동 보호 없는 조정과 화해는 위험해요</div>
+                        <div class="keyword-card">가정폭력 피해 아동은 어디에서 보호받을 수 있나요</div>
+                    </div>
+                    <div class="body-text fade-up">
+                        <p>이혼 사건에서 법원이 가장 먼저 들여다 보는 것은 부모끼리의 문제예요. 결혼을 끝낼 수 있는지, 아이를 누가 키울지, 부모가 언제 아이를 만날지가 재판의 중심이에요.
+                            아이는 이 결정의 영향을 가장 크게 받지만, 실제 절차에서는 부모 문제 뒤에 놓이는 경우가 많아요.</p>
+                        <p>가정폭력이 함께 있는 이혼 사건에서는 이 문제가 더 분명해져요. 폭력은 부부 사이의 일로 따로 다뤄지고, 아이가 그 폭력을 직접 겪었거나 반복해서 보고 자랐다는 사실은
+                            충분히 생각되어지지 않아요. 그래서 폭력이 있었던 부모와의 만남이 그대로 이어지거나, 아이가 여전히 불안한 환경에 놓이게 되는 일이 생겨요.</p>
+                        <p>지금의 제도에서는 이혼 사건, 가정폭력 사건, 아이를 보호하는 사건이 서로 다른 절차로 나뉘어 처리돼요. 같은 집에서 벌어진 일인데도, 법원은 그 일을 조각난
+                            사건으로만 보게 돼요. 이 과정에서 아이에게 이미 여러 차례 위험 신호가 있었더라도, 그것이 하나로 모이지 않으면 늦게 알아차리게 돼요.</p>
+                    </div>
+                    <div class="pull-quote">아이의 안전과 삶을 함께 다뤄야 하는 문제로 다시 보아야 하지 않을까요?</div>
+                    <div class="body-text fade-up">
+                        <p>아이의 말이 제대로 들리지 않는 문제도 반복돼요. 법에는 아이의 의견을 듣도록 되어 있지만, 실제 재판에서는 형식적으로 한 번 묻고 넘어가는 경우가 많아요. 아이가
+                            무엇을 무서워하는지, 집에서 어떤 일이 계속되고 있는지, 누구와 있을 때 더 안전한지는 판결에 충분히 담기지 않아요. 특히 가정폭력이 있는 상황에서는 아이가 솔직하게
+                            말하기 더 어려운데, 이를 보호해 주는 장치는 부족해요.</p>
+                        <p>이런 현실을 바꾸려면, 먼저 이혼과 가정폭력 사건을 부모의 다툼으로만 봐서는 안 되지 않을까요? 아이의 안전과 삶을 함께 다뤄야 하는 문제로 다시 보아야 하지
+                            않을까요?</p>
+                        <p>가정폭력이 있었거나 그럴 가능성이 보일 때는, 이를 단순한 부부 갈등으로 넘기지 말고 아이에게 어떤 영향을 주는지부터 살펴보는 것이 필요하겠죠. 양육권이나 만남을 정할
+                            때도, 부모의 권리보다 아이가 실제로 안전한지가 먼저 기준이 되어야 하고요.</p>
+                        <p>같은 가정에서 벌어진 이혼, 가정폭력, 아이 보호 문제를 따로따로 보지 말고, 한 흐름으로 이어서 판단할 필요가 있지 않을까요? 그래야 법원이 위험을 더 빨리
+                            알아차리고, 아이가 보호의 빈틈에 놓이지 않도록 도울 수 있으니까요.</p>
+                        <p>아이의 말을 듣는 방식도 다시 생각해 보면 좋겠어요. 아이가 자신의 상황을 직접 말할 수 있는 시간과 방법을 만들어 기다려주고, 그 말이 단순한 듣고 마는 것이 아니라
+                            실제 결정에 영향을 주도록 하는 것이죠. 아이는 무조건 보호만 받아야 하는 대상이 아니라, 자신의 삶에 대해 말할 수 있는 사람이니까요.</p>
+                        <p>이혼과 가정폭력 사건에서 법원은 단순히 어른들의 분쟁을 정리하는 곳에 머물러서는 안 되요. 아이가 위험한 환경에서 벗어나 안전하게 살아갈 수 있도록 돕는 역할까지 함께
+                            맡는 것이 점점 더 중요해지고 있어요.</p>
+                        <p>이혼과 가정폭력 사건을 아이의 삶이라는 관점에서 어떻게 다시 볼 지, 이 보고서를 통해 같이 고민해주실래요?</p>
+                    </div>
+                    <div class="media-stack fade-up">
+                        <div class="media-box">
+                            <h4><span class="media-label">VIDEO</span> 영상으로 보기</h4>
+                            <div class="video-wrapper"><iframe
+                                    data-src="https://www.youtube.com/embed/FJAHsn-hwuI?rel=0&modestbranding=1"
+                                    title="이혼 가정폭력 영상" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                                    loading="lazy"></iframe></div>
+                        </div>
+                        <div class="media-box">
+                            <h4><span class="media-label">PDF</span> 보고서 원문 보기</h4>
+                            <div class="pdf-preview"><iframe data-src="drac-report.pdf#page=53&navpanes=0&toolbar=0"
+                                    title="보고서 PDF" loading="lazy"></iframe></div>
+                            <a href="drac-report.pdf#page=53" target="_blank" class="cta-btn">📖 PDF 전체 열기 (53쪽부터)</a>
+                        </div>
+                    </div>
+                    <div class="nav-prompt"><button class="nav-btn" onclick="goSlide(1)">← 이전: 아동학대</button><button
+                            class="nav-btn next" onclick="goSlide(3)">다음: 소년범 →</button></div>
+                </div>
+            </section>
+
+            <!-- Slide 3: 소년범 -->
+            <section class="slide s-juvenile" id="slide3" aria-label="소년범">
+                <div class="reading-bar">
+                    <div class="reading-fill" id="rf3"></div>
+                </div>
+                <div class="section-pad">
+                    <div class="section-header fade-up">
+                        <div class="section-icon">🌱</div>
+                        <h2>아이를 벌주는 재판, 아이를 바꾸는 재판</h2>
+                        <p class="section-sub">-소년범 사건, 아이를 살리는 개입은 가능할까-</p>
+                    </div>
+                    <div class="keywords fade-up">
+                        <div class="keyword-card">같은 아이가 계속 법원에 오는 이유가 있어요</div>
+                        <div class="keyword-card">소년범 사건에서 법원은 어디까지 개입할 수 있을까요</div>
+                        <div class="keyword-card">소년범에게도 보호가 필요한 순간이 있어요</div>
+                        <div class="keyword-card">다시 잘못하지 않게 돕는 재판이 될 수 있을까요</div>
+                    </div>
+                    <div class="body-text fade-up">
+                        <p>소년사건 재판은 만 10세 이상 19세 미만 아이가 잘못을 저질렀을 때 열려요. 형사재판처럼 처벌을 먼저 생각하기보다, 다시 잘 살아갈 수 있게 돕는 데 목적이
+                            있어요. 그래서 벌금이나 징역 대신 보호관찰, 상담, 시설에서 지내기 같은 보호조치가 주로 내려져요. 재판에서는 아이가 왜 그런 행동을 했는지, 집과 학교 상황은
+                            어떤지까지 함께 살펴보고, 아이에게 맞는 도움을 정하려고 해요.</p>
+                        <p>그런데 소년범 사건에서 법원이 가장 먼저 보는 것은 '이 아이가 무슨 잘못을 했는지'예요. 소년범 사건은 형사재판과는 다르다고 말하지만, 실제 현장에서는 벌을 주는
+                            방식에 가까운 결정이 반복되기도 해요. 이 과정에서 아이가 어떤 환경에서 자랐는지, 집과 학교에서 어떤 어려움을 겪고 있는지는 충분히 드러나지 않는 경우가 많아요.
+                            잘못의 크기는 꼼꼼히 따지지만, 잘못이 생긴 이유는 깊이 보기 어려워요.</p>
+                        <p>가정폭력이나 이혼 상황 속에서 자란 아이가 범죄를 저지르게 되면, 같은 아이가 여러 번 법원을 오가게 되는 일이 생겨요. 이혼 사건도, 가정폭력 사건도, 소년 사건도
+                            모두 가정법원에서 다뤄지니까요. 같은 아이의 이야기인데도 사건은 서로 다른 절차로 나뉘어 처리돼요. 그래서 법원은 매번 '다른 사건'을 보는 셈이 되고, 아이의 삶은
+                            이어진 흐름으로 보이지 않게 돼요.</p>
+                    </div>
+                    <div class="pull-quote">삶의 큰 갈래길에 놓인 소년이 소년 사건을 계기로 달라질 수 있는 방법은, 법원에 있어요.</div>
+                    <div class="body-text fade-up">
+                        <p>소년범 사건은 집, 학교, 지역에서의 문제와 이어져 있어요. 그런데 이 문제들이 재판 안으로 충분히 들어오지 못하면, 법원의 결정은 아이의 일상과 어긋나게 돼요.
+                            보호관찰을 받게 해도, 지역에서 아이를 도와줄 사람과 공간이 없으면 제대로 된 보호가 되기 어렵고요. 시설에 보내도, 그 안에서 어떤 도움을 받았는지, 나온 뒤에는
+                            어떻게 이어지는지에 대한 연결이 약하면 다시 예전 모습으로 돌아가기 쉬워요.</p>
+                        <p>삶의 큰 갈래길에 놓인 소년이 소년 사건을 계기로 달라질 수 있는 방법은, 법원에 있어요. 결정을 내릴 때, "보호관찰"이나 "시설 위탁"처럼 큰 틀만 적어두는 게
+                            아니라, 아이에게 실제로 필요한 조건을 결정문에 함께 적어두는 방식을 도입해 보면 어떨까요? 예를 들면, 상담·치료를 꼭 받게 할지, 학교나 보호자와 어떤 약속을
+                            지켜야 하는지, 다시 위험한 또래와 어울리지 않도록 어떤 도움을 붙일지 같은 구체 조건을 함께 적어두는 거예요.</p>
+                        <p>집행이 시작된 뒤에는, 그 조건들이 실제로 지켜지고 있는지 반드시 확인하는 게 좋겠죠. "조건을 붙였다"에서 끝나지 말고, 보호관찰이나 시설 생활 과정에서 그 조건이
+                            지켜졌는지, 효과가 있었는지를 정해진 방식으로 점검해야 더 잘 지킬 수 있을 테니까요. 점검 결과에 따라 조정을 하거나 보완할 수 있는 길도 함께 열어둘 수 있고요.
+                        </p>
+                        <p>소년범 사건에서 법원의 역할은 "처분을 고르는 것"에서 끝나지 않아요. 처분이 아이의 삶에서 실제로 작동하도록 설계하고, 집행이 흐트러지지 않게 끝까지 확인하는
+                            역할까지 법원이 잘 해낼 수 있을까요? 무엇이 문제이고, 그 문제를 아이의 삶을 염두에 두고 어떻게 바꿀 수 있을지, 아래 보고서를 함께 읽어보실래요?</p>
+                    </div>
+                    <div class="media-stack fade-up">
+                        <div class="media-box">
+                            <h4><span class="media-label">VIDEO</span> 영상으로 보기</h4>
+                            <div class="video-wrapper"><iframe
+                                    data-src="https://www.youtube.com/embed/_ohXKTkautI?rel=0&modestbranding=1"
+                                    title="소년범 영상" frameborder="0"
+                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+                                    loading="lazy"></iframe></div>
+                        </div>
+                        <div class="media-box">
+                            <h4><span class="media-label">PDF</span> 보고서 원문 보기</h4>
+                            <div class="pdf-preview"><iframe data-src="drac-report.pdf#page=115&navpanes=0&toolbar=0"
+                                    title="보고서 PDF" loading="lazy"></iframe></div>
+                            <a href="drac-report.pdf#page=115" target="_blank" class="cta-btn">📖 PDF 전체 열기 (115쪽부터)</a>
+                        </div>
+                    </div>
+                    <div class="nav-prompt"><button class="nav-btn" onclick="goSlide(2)">← 이전: 이혼·가정폭력</button><button
+                            class="nav-btn" onclick="goSlide(0)">🏠 처음으로</button></div>
+                    <footer class="footer" style="margin-top:60px;border-radius:var(--r);background:var(--white)">
+                        <p>© DRAC 장애인권익옹호기관 · 통합적 관점에서 본 가정법원 아동 사건 실무의 개선과제</p>
+                    </footer>
+                </div>
+            </section>
+
+        </div>
+    </main>
+    <script src="app.js"></script>
+</body>
+
 </html>
