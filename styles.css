@@ -28,6 +28,7 @@
 html,
 body {
     height: 100vh;
+    height: 100dvh;
     overflow: hidden
 }
 
@@ -55,7 +56,8 @@ body {
     position: relative;
     overflow: hidden;
     width: 100vw;
-    height: 100vh
+    height: 100vh;
+    height: 100dvh
 }
 
 .slide-track {
@@ -67,10 +69,13 @@ body {
 .slide {
     flex: 0 0 100vw;
     height: 100vh;
+    height: 100dvh;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
     scroll-behavior: smooth;
     position: relative;
-    overscroll-behavior-y: contain
+    overscroll-behavior-y: contain;
+    padding-bottom: env(safe-area-inset-bottom, 0px)
 }
 
 .slide::-webkit-scrollbar {
@@ -86,13 +91,14 @@ body {
 .hero-slide {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
     text-align: center;
-    padding: 100px 24px 80px;
+    padding: 80px 24px 80px;
     background: linear-gradient(135deg, #FFF8F0 0%, #FFF 25%, #F0F7FF 50%, #FFF 75%, #F0FFF4 100%);
     position: relative;
-    overflow: hidden
+    overflow-y: auto;
+    overflow-x: hidden
 }
 
 .hero-slide::before {
@@ -816,6 +822,10 @@ body {
 }
 
 @media(max-width:700px) {
+    .hero-slide {
+        padding: 48px 20px 60px
+    }
+
     .topic-cards {
         grid-template-columns: 1fr;
         max-width: 400px
